@@ -1,0 +1,25 @@
+{
+  "name": "display-video-360-skills",
+  "displayName": "Display & Video 360 Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 AI agent skills for Google Display & Video 360 (DV360): programmatic campaign planning, PMP deals, pacing, creative, Floodlight, reporting and experiments.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/display-video-360-skills",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Display & Video 360",
+    "DV360",
+    "programmatic advertising",
+    "Google Marketing Platform",
+    "Floodlight",
+    "Bid Manager",
+    "PMP",
+    "agent skills"
+  ]
+}
